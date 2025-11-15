@@ -1,0 +1,33 @@
+.stub-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding-bottom: 100px;
+}
+
+.stub-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+.stub-icon {
+  font-size: 80px;
+  margin-bottom: 24px;
+}
+
+.stub-content h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+.stub-content p {
+  font-size: 18px;
+  color: #666;
+  margin: 0;
+}
+

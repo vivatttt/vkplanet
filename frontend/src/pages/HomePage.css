@@ -1,0 +1,263 @@
+.home-page {
+  min-height: 100vh;
+  background: var(--color-background-alt);
+  padding-bottom: 80px;
+}
+
+.home-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 20px 20px;
+}
+
+.actions-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.action-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  cursor: pointer;
+  transition: var(--transition);
+  border: 1px solid var(--color-border);
+}
+
+.action-card:active {
+  transform: scale(0.98);
+}
+
+.action-icon-wrapper {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.action-icon-wrapper.map {
+  background: var(--color-blue-light);
+}
+
+.action-icon-wrapper.charity {
+  background: var(--color-purple-light);
+}
+
+.action-icon-wrapper.info {
+  background: rgba(107, 203, 143, 0.1);
+}
+
+.action-icon-wrapper.catalog {
+  background: rgba(76, 154, 255, 0.1);
+}
+
+.action-content {
+  flex: 1;
+}
+
+.action-content h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.action-content p {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .home-content {
+    padding: 25px 16px 20px;
+  }
+
+  .action-card {
+    padding: 16px;
+  }
+
+  .action-icon-wrapper {
+    width: 48px;
+    height: 48px;
+  }
+
+  .action-content h3 {
+    font-size: 1rem;
+  }
+
+  .action-content p {
+    font-size: 0.8rem;
+  }
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.modal-content.how-it-works {
+  background: white;
+  border-radius: var(--radius-md);
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  padding: 24px 24px 20px;
+  border-bottom: 1px solid var(--color-border);
+  gap: 16px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 0;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  max-width: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.modal-close:active {
+  transform: scale(0.9);
+  color: var(--color-text-primary);
+}
+
+.how-it-works-steps {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.step-icon {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-sm);
+  background: var(--color-background-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-content {
+  flex: 1;
+  padding-top: 4px;
+}
+
+.step-content h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.step-content p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.step-arrow {
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  font-weight: bold;
+  margin: -8px 0;
+}
+
+@media (max-width: 480px) {
+  .modal-overlay {
+    padding: 16px;
+  }
+
+  .modal-content.how-it-works {
+    max-height: 85vh;
+  }
+
+  .modal-header {
+    padding: 20px 20px 16px;
+  }
+
+  .modal-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .how-it-works-steps {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .step {
+    gap: 12px;
+  }
+
+  .step-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .step-content h3 {
+    font-size: 1rem;
+  }
+
+  .step-content p {
+    font-size: 0.85rem;
+  }
+
+  .step-arrow {
+    font-size: 1.3rem;
+    margin: -6px 0;
+  }
+}

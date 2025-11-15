@@ -1,0 +1,13 @@
+.env
+*.log
+tmp/
+dist/
+vendor/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+

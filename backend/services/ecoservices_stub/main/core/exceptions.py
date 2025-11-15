@@ -1,0 +1,2 @@
+class FandomatNotFoundError(Exception):
+    pass

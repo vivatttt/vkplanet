@@ -1,0 +1,170 @@
+.ecology-page {
+  min-height: 100vh;
+  background: var(--color-background-alt);
+  padding-bottom: 80px;
+}
+
+.ecology-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 80px 20px 20px;
+}
+
+.scan-button {
+  width: 100%;
+  padding: 18px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: var(--transition);
+  margin-bottom: 24px;
+}
+
+.scan-button:active {
+  transform: scale(0.98);
+  background: var(--color-primary-dark);
+}
+
+.message-box {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 24px;
+  text-align: center;
+  font-weight: 500;
+  border: 1px solid var(--color-primary);
+  font-size: 0.9rem;
+}
+
+.ecology-summary {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  margin-bottom: 16px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.summary-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.summary-content {
+  flex: 1;
+}
+
+.summary-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.summary-label {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.summary-stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.summary-mini {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.level-badge {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.map-button {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.map-button:active {
+  transform: scale(0.98);
+  background: var(--color-primary-dark);
+}
+
+@media (max-width: 480px) {
+  .ecology-content {
+    padding: 60px 16px 20px;
+  }
+
+  .scan-button {
+    padding: 16px;
+    font-size: 1rem;
+  }
+
+  .ecology-summary {
+    padding: 18px;
+  }
+
+  .summary-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .summary-value {
+    font-size: 1.75rem;
+  }
+
+  .summary-label {
+    font-size: 0.85rem;
+  }
+
+  .map-button {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,144 @@
+.fund-card {
+  background: white;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition);
+  border: 1px solid var(--color-border);
+}
+
+.fund-card:active {
+  transform: scale(0.98);
+}
+
+.fund-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.fund-content {
+  padding: 20px;
+}
+
+.fund-header {
+  margin-bottom: 12px;
+}
+
+.fund-amounts-compact {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 6px 12px;
+  background: var(--color-background-alt);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.fund-amount-collected {
+  font-size: 1rem;
+  color: var(--color-primary);
+}
+
+.fund-amount-separator {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}
+
+.fund-amount-target {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.fund-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.fund-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+  flex: 1;
+}
+
+.fund-external-link {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+}
+
+.fund-external-link:hover {
+  background: var(--color-background-alt);
+  color: var(--color-primary);
+}
+
+.fund-external-link:active {
+  transform: scale(0.95);
+}
+
+.fund-city {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin: 0 0 12px 0;
+}
+
+.fund-description {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+}
+
+.fund-progress {
+  margin-bottom: 16px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: var(--color-background-alt);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+.donate-button {
+  width: 100%;
+  padding: 12px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.donate-button:active {
+  transform: scale(0.98);
+  background: var(--color-primary-dark);
+}
+

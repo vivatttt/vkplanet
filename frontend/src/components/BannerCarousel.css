@@ -1,0 +1,150 @@
+.banner-carousel {
+  width: 100%;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.banner-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: var(--shadow-md);
+}
+
+.banner-slide.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.banner-slide.green {
+  background: linear-gradient(135deg, #A8E6CF 0%, #7DD3A0 100%);
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+}
+
+.banner-slide.purple {
+  background: linear-gradient(135deg, #D4C5F9 0%, #B8A3E8 100%);
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+}
+
+.banner-slide.blue {
+  background: linear-gradient(135deg, #B3E5FC 0%, #81D4FA 100%);
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+}
+
+.banner-content {
+  text-align: center;
+  color: var(--color-text-primary);
+  max-width: 90%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.banner-main {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 8px;
+  white-space: pre-line;
+}
+
+.banner-secondary {
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.banner-description {
+  font-size: 0.9rem;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+.banner-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.banner-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-border);
+  cursor: pointer;
+  transition: var(--transition);
+  padding: 0;
+}
+
+.banner-dot.active {
+  background: var(--color-primary);
+  width: 24px;
+  border-radius: 4px;
+}
+
+.banner-dot:active {
+  transform: scale(0.9);
+}
+
+@media (max-width: 480px) {
+  .banner-container {
+    height: 180px;
+  }
+
+  .banner-slide {
+    padding: 20px 16px;
+  }
+
+  .banner-content {
+    padding: 12px 16px;
+  }
+
+  .banner-main {
+    font-size: 1.3rem;
+  }
+
+  .banner-secondary {
+    font-size: 0.8rem;
+  }
+
+  .banner-description {
+    font-size: 0.85rem;
+    margin-top: 10px;
+  }
+}
+

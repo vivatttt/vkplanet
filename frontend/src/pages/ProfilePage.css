@@ -1,0 +1,283 @@
+.profile-page {
+  min-height: 100vh;
+  background: var(--color-background-alt);
+  padding: 80px 16px 40px;
+}
+
+.profile-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.back-button {
+  background: white;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.back-button:active {
+  background: var(--color-background-alt);
+  transform: scale(0.98);
+}
+
+.profile-id {
+  text-align: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: white;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.id-label {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+  display: block;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.id-value {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-family: 'Courier New', monospace;
+  letter-spacing: 1px;
+}
+
+.balances {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.balance-card {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.balance-card:active {
+  transform: scale(0.98);
+}
+
+.balance-icon {
+  font-size: 1.75rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.balance-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.balance-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0 auto 6px auto;
+  line-height: 1;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+
+.balance-description {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  margin: 8px auto 0 auto;
+  text-align: center;
+  width: 100%;
+}
+
+.stats-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-block {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-block::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  width: 80px;
+  height: 80px;
+  transform: translateY(-50%);
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+
+.stat-block.charity-block::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232C8B3D'%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/%3E%3C/svg%3E") no-repeat center;
+  background-size: contain;
+}
+
+.stat-block-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-background-alt);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.stat-block-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.stat-block-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-block-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.stat-block-label {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.stat-block-rank {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+
+@media (max-width: 480px) {
+  .profile-page {
+    padding: 60px 12px 40px;
+  }
+
+  .back-button {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+  }
+
+  .profile-id {
+    padding: 10px;
+    margin-bottom: 14px;
+  }
+
+  .id-value {
+    font-size: 1.05rem;
+  }
+
+  .balances {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .balance-card {
+    padding: 16px 12px;
+  }
+
+  .balance-icon {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+
+  .balance-value {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+  }
+
+
+  .balance-description {
+    font-size: 0.65rem;
+    margin-top: 6px;
+  }
+
+  .stats-section {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .stat-block {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .stat-block-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stat-block-value {
+    font-size: 1.6rem;
+  }
+
+  .stat-block-label-row {
+    gap: 8px;
+  }
+
+  .stat-block-label {
+    font-size: 0.75rem;
+  }
+
+  .stat-block-rank {
+    font-size: 0.75rem;
+  }
+
+}
